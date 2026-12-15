@@ -2,6 +2,11 @@ CREATE DATABASE ecommerce;
 USE ecommerce;
 
 CREATE TABLE categorie (
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+nom TEXT NOT NULL
+);
+
+CREATE TABLE produit (
     id PRIMARY KEY AUTO_INCREMENT,
-    valeur VARCHAR(50)
+    nom VARCHAR(100)
 );
